@@ -1,0 +1,140 @@
+{
+  "item": {
+    "id": "com.dreamqiu.atlas.shelter",
+    "restype": "other",
+    "name": "辐射避难所",
+    "description": "大门外站着六名居民，你手里只有 520 个瓶盖。第一间房建在哪里？谁去发电，谁来准备晚餐，又该让谁带上最好的枪，独自走进废土？\n\n在《辐射避难所》里，给你的避难所选一个三位数编号，沿着电梯一层层向地下扩建。把力气大的居民派到发电站，让身手敏捷的人经营餐厅，净水站则交给感知敏锐的居民。随时查看电力、食物和水的收支，把最紧缺的资源补上。\n\n发电站突然起火，净水站又闯进了辐射蟑螂。眼下该从哪间房抽人支援？赶到现场指挥居民扑救，给伤员用药，再让大家回到岗位。等基地住满 200 人，你还能认出最早来报到的那六位吗？\n\n当人口达到 10 人，就能建造监督者办公室，组建小队外出执行任务。搜索房间，指挥队员集火，等准星重合时打出暴击。带着战利品回到大门前，再决定哪些装备留给居民，哪些换成下一层的建设资金。\n\n第 8～9 张截图展示另购的「废土伙伴」，第 10～11 张展示另购的「新维加斯远征」。\n\n【支持的固件版本】\n小米手环 9　3.1.17、3.1.32、3.1.35\n小米手环 9 Pro　3.1.175、3.1.187、3.1.190\n小米手环 10　3.1.26、3.1.28、3.1.33\n小米手环 10 Pro　3.101.028、3.101.036、3.101.043\n小米手环 11　4.100.139、4.100.155、4.100.177、4.100.179、4.100.188\n购买前请核对手环型号和完整固件版本。其他版本请先在 AtlasHub 中确认兼容性。\n\n【安装与授权】\n本体需付费，每份授权绑定一只手环，换手环需另购。同一只手环可用原账号恢复授权。点击安装后由 AtlasHub 插件接管。请登录并核对手环和固件兼容性，首次使用需安装手环端管理器。\n\n如需帮助，请在 AtlasHub 的「我的」中打开「反馈与工单」。",
+    "preview": [
+      "media/01-pro-1.png",
+      "media/02-pro-2.png",
+      "media/03-pro-3.png",
+      "media/04-pro-4.png",
+      "media/05-pro-5.png",
+      "media/06-pro-6.png",
+      "media/07-pro-7.png",
+      "media/08-pro-8.png",
+      "media/09-pro-9.png",
+      "media/10-pro-10.png",
+      "media/11-pro-11.png",
+      "media/12-narrow-1.png",
+      "media/13-narrow-2.png",
+      "media/14-narrow-3.png",
+      "media/15-narrow-4.png",
+      "media/16-narrow-5.png",
+      "media/17-narrow-6.png",
+      "media/18-narrow-7.png",
+      "media/19-narrow-8.png",
+      "media/20-narrow-9.png",
+      "media/21-narrow-10.png",
+      "media/22-narrow-11.png",
+      "media/23-disclaimer.png"
+    ],
+    "icon": "media/icon.png",
+    "cover": "media/cover.webp",
+    "author": [
+      {
+        "name": "Dreamqiu",
+        "bindABAccount": true
+      }
+    ]
+  },
+  "links": [
+    {
+      "title": "游戏主页",
+      "url": "https://atlashub.cn/?game=dreamqiu.shelter",
+      "icon": "globe"
+    },
+    {
+      "title": "AtlasHub用户交流群",
+      "url": "https://qm.qq.com/q/GUtwo7B8se",
+      "icon": "chats-circle"
+    }
+  ],
+  "downloads": {
+    "xmb10": {
+      "version": "1.0.0",
+      "file_name": "",
+      "versionCode": 113,
+      "updatelogs": [
+        {
+          "version": "1.0.0",
+          "content": "首次发布，支持两款可选拓展包。"
+        }
+      ]
+    },
+    "xmb10nfc": {
+      "version": "1.0.0",
+      "file_name": "",
+      "versionCode": 113,
+      "updatelogs": [
+        {
+          "version": "1.0.0",
+          "content": "首次发布，支持两款可选拓展包。"
+        }
+      ]
+    },
+    "xmb10p": {
+      "version": "1.0.0",
+      "file_name": "",
+      "versionCode": 113,
+      "updatelogs": [
+        {
+          "version": "1.0.0",
+          "content": "首次发布，支持两款可选拓展包。"
+        }
+      ]
+    },
+    "xmb11": {
+      "version": "1.0.0",
+      "file_name": "",
+      "versionCode": 113,
+      "updatelogs": [
+        {
+          "version": "1.0.0",
+          "content": "首次发布，支持两款可选拓展包。"
+        }
+      ]
+    },
+    "xmb11nfc": {
+      "version": "1.0.0",
+      "file_name": "",
+      "versionCode": 113,
+      "updatelogs": [
+        {
+          "version": "1.0.0",
+          "content": "首次发布，支持两款可选拓展包。"
+        }
+      ]
+    },
+    "xmb9p": {
+      "version": "1.0.0",
+      "file_name": "",
+      "versionCode": 113,
+      "updatelogs": [
+        {
+          "version": "1.0.0",
+          "content": "首次发布，支持两款可选拓展包。"
+        }
+      ]
+    },
+    "xmb9": {
+      "version": "1.0.0",
+      "file_name": "",
+      "versionCode": 113,
+      "updatelogs": [
+        {
+          "version": "1.0.0",
+          "content": "首次发布，支持两款可选拓展包。"
+        }
+      ]
+    }
+  },
+  "ext": {
+    "pluginInstall": {
+      "plugin": "AtlasHub",
+      "data": {
+        "game_id": "dreamqiu.shelter"
+      }
+    }
+  }
+}
